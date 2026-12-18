@@ -1,0 +1,34 @@
+body{
+    margin: 0%;
+}
+
+a{
+    color: darkred;
+}
+
+
+
+h2{
+    font-size: 30px;
+
+}
+span{
+    color: rgba(139, 0, 0, 0.76);
+    font-size: 15px;
+}
+.card-text{
+    font-size: 25px;
+}
+h3{
+    background-color: #0d1f3c;
+}
+footer{
+    background-color: #0d1f3c;
+}
+.card2{
+    background-color: #0d1f3c;
+}
+
+
+
+

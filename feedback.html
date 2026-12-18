@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact us</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="./feedback.css">
+  <link rel="stylesheet" href="./feedback.css">
+
+
+</head>
+
+
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-light shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#" style="color: #0d1f3c;">
+        <img src="images\klensco.png" alt="Website Logo" width="45" height="45" class="me-3 rounded-circle">
+        KlensCoLtd
+      </a>
+      <!-- mobile menu button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#myNavbar"> <span
+          class="navbar-toggler-icon"></span></button>
+
+      <div class="collapse navbar-collapse" id="myNavbar">
+        <ul class="navbar-nav ms-auto" >
+
+          <li class="nav-item">
+            <a class="nav-link active  " href="./index.html" style="color: #0d1f3c;">Home</a>
+
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link active" href="./aboutus.html"style="color: #0d1f3c;">About</a>
+
+          </li>
+          <li>
+            <a class="nav-link active " href="./services.html"style="color: #0d1f3c;">Our Services</a>
+          </li>
+          <li>
+            <a class="nav-link active" href="./feedback.html"style="color: #0d1f3c;">Contact us</a>
+          </li>
+          <!-- <li>
+                        <a class="nav-link active text-danger" href="./project.html">Project</a>
+                    </li> -->
+        </ul>
+
+      </div>
+    </div>
+
+
+  </nav>
+
+
+
+
+
+  <div class="container py-5 ">
+    <div class=" row justify-content-right ">
+      <div class="col-md-6 ">
+        <div class="fixed-text card shadow-sm border-2 rounded-3 text-dark " style="border-color: #0d1f3c;">
+
+
+          <div class="card-header  text-light text-center py-4 rounded-top-3">
+            <h2 class="mb-1 fw-bold">Loan Application Form</h2>
+            <p class="mb-0 small text-light">Complete the details below to apply for quick credit</p>
+          </div>
+
+          <div class="card-body p-4 p-md-5">
+            <form action="#" method="POST" enctype="multipart/form-data">
+
+
+              <h5 class="text-dark border-bottom pb-2 mb-3">1. Personal Information</h5>
+              <div class="row g-3 mb-4">
+                <div class="col-md-6">
+                  <label for="firstName" class="form-label">First Name <span class="text-danger">*</span></label>
+                  <input type="text" class="form-control" id="firstName" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="lastName" class="form-label">Last Name <span class="text-danger">*</span></label>
+                  <input type="text" class="form-control" id="lastName" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="dob" class="form-label">Date of Birth <span class="text-danger">*</span></label>
+                  <input type="date" class="form-control" id="dob" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="nin" class="form-label">National ID Number (NIN) <span
+                      class="text-danger">*</span></label>
+                  <input type="text" class="form-control" id="nin" placeholder="e.g., CM90012345678X" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="phone" class="form-label">Phone Number (Mobile Money) <span
+                      class="text-danger">*</span></label>
+                  <input type="tel" class="form-control" id="phone" placeholder="e.g., 0772 123456" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email Address</label>
+                  <input type="email" class="form-control" id="email" placeholder="name@example.com">
+                </div>
+                <div class="col-12">
+                  <label for="address" class="form-label">Current Residential Address <span
+                      class="text-danger">*</span></label>
+                  <input type="text" class="form-control" id="address" placeholder="Village/Zone, Parish, District"
+                    required>
+                </div>
+              </div>
+
+
+              <h5 class="text-dark border-bottom pb-2 mb-3">2. Loan Details</h5>
+              <div class="row g-3 mb-4">
+                <div class="col-md-6">
+                  <label for="loanAmount" class="form-label">Requested Amount (UGX) <span
+                      class="text-danger">*</span></label>
+                  <div class="input-group">
+                    <span class="input-group-text">UGX</span>
+                    <input type="number" class="form-control" id="loanAmount" min="50000" step="10000"
+                      placeholder="500000" required>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <label for="loanTenure" class="form-label">Repayment Period <span class="text-danger">*</span></label>
+                  <select class="form-select" id="loanTenure" required>
+                    <option value="" selected disabled>Select duration...</option>
+                    <option value="1">1 Month</option>
+                    <option value="3">3 Months</option>
+                    <option value="6">6 Months</option>
+                    <option value="12">12 Months</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="loanPurpose" class="form-label">Purpose of Loan <span class="text-danger">*</span></label>
+                  <select class="form-select" id="loanPurpose" required>
+                    <option value="" selected disabled>Select purpose...</option>
+                    <option value="business">Housing and Asset Finance</option>
+                    <option value="personal">Agricultural Loan</option>
+                    <option value="education"> Education Loan</option>
+                    <option value="agriculture">Business Loan</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="disbursement" class="form-label">Preferred Disbursement Method <span
+                      class="text-danger">*</span></label>
+                  <select class="form-select" id="disbursement" required>
+                    <option value="" selected disabled>Choose method...</option>
+                    <option value="mtn">MTN Mobile Money</option>
+                    <option value="airtel">Airtel Money</option>
+                    <option value="bank">Bank Transfer</option>
+                  </select>
+                </div>
+              </div>
+
+
+              <h5 class="text-dark border-bottom pb-2 mb-3">3. Employment & Income</h5>
+              <div class="row g-3 mb-4">
+                <div class="col-md-6">
+                  <label for="employmentStatus" class="form-label">Employment Status <span
+                      class="text-danger">*</span></label>
+                  <select class="form-select" id="employmentStatus" required>
+                    <option value="" selected disabled>Select status...</option>
+                    <option value="employed">Salaried Employee</option>
+                    <option value="self-employed">Self-Employed / Business Owner</option>
+                    <option value="casual">Casual Worker</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="monthlyIncome" class="form-label">Estimated Monthly Income (UGX) <span
+                      class="text-danger">*</span></label>
+                  <div class="input-group">
+                    <span class="input-group-text">UGX</span>
+                    <input type="number" class="form-control" id="monthlyIncome" required>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <label for="employerName" class="form-label">Employer or Business Name <span
+                      class="text-danger">*</span></label>
+                  <input type="text" class="form-control" id="employerName" required>
+                </div>
+              </div>
+
+
+              <h5 class="text-dark border-bottom pb-2 mb-3">4. Guarantor / Referee Details</h5>
+              <div class="row g-3 mb-4">
+                <div class="col-md-4">
+                  <label for="guarantorName" class="form-label">Full Name <span class="text-danger">*</span></label>
+                  <input type="text" class="form-control" id="guarantorName" required>
+                </div>
+                <div class="col-md-4">
+                  <label for="guarantorPhone" class="form-label">Phone Number <span class="text-danger">*</span></label>
+                  <input type="tel" class="form-control" id="guarantorPhone" required>
+                </div>
+                <div class="col-md-4">
+                  <label for="relationship" class="form-label">Relationship <span class="text-danger">*</span></label>
+                  <input type="text" class="form-control" id="relationship" placeholder="e.g., Spouse, Colleague"
+                    required>
+                </div>
+              </div>
+
+
+              <h5 class="text-dark border-bottom pb-2 mb-3">5. Document Uploads</h5>
+              <div class="row g-3 mb-4">
+                <div class="col-md-6">
+                  <label for="idUpload" class="form-label">Copy of National ID / Passport <span
+                      class="text-danger">*</span></label>
+                  <input class="form-control" type="file" id="id" accept=".jpg,.jpeg,.png,.pdf" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="statementUpload" class="form-label">3-Month Bank / Mobile Money Statement</label>
+                  <input class="form-control" type="file" id="statementUpload" accept=".pdf,.csv,.xlsx">
+                </div>
+              </div>
+
+
+              <div class="form-check mb-4">
+                <input class="form-check-input" type="checkbox" id="termsCheck" required>
+                <label class="form-check-label small text-dark" for="termsCheck">
+                  I confirm that the information provided is accurate and authorize the lender to verify my details and
+                  conduct a credit check.
+                </label>
+              </div>
+
+
+              <div class="d-grid gap-2">
+                <button type="submit" class="btn btn-danger btn-lg">Submit Loan Application</button>
+              </div>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div>
+          <section class="py-5">
+            <div class="container">
+              <!-- Section Header -->
+              <div class="text-center mb-5">
+                <h2 class="fw-bold">Transparent Loan Rates</h2>
+                <p class="text-muted">Compare our flexible financing options tailored to your goals.</p>
+              </div>
+
+
+
+
+              <div class="col">
+                <div class="card h-100 shadow border-2 rounded-4 position-relative" style="border-color: #0d1f3c;">
+                  <div class="position-absolute top-0 start-50 translate-middle">
+
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="mb-3 mt-2">
+                      <span class="badge  text-white rounded-pill px-3 py-2"
+                        style="background-color: #8b0000dc;">Ratings</span>
+                    </div>
+                    <h4 class="card-title fw-bold">Loan Rates</h4>
+                    <p class="text-muted small">Fixed-rate financing for homebuyers and refinancing.</p>
+
+                    <div class="my-3">
+                      <span class="text-muted small d-block">Rates starting at</span>
+                      <span class="display-5 fw-bold " style="color: #8b0000dc;">2.8%</span>
+                      <span class="text-muted">PER MONTH</span>
+                    </div>
+
+                    <ul class="list-unstyled my-4 flex-grow-1">
+                      <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>15-Year & 30-Year fixed
+                        terms</li>
+                      <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>As low as 3% down
+                        payment</li>
+                      <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>60-day rate lock
+                        guarantee</li>
+                      <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Dedicated loan officer
+                      </li>
+                    </ul>
+
+
+                  </div>
+                </div>
+              </div>
+
+
+
+              <!-- Disclaimer -->
+              <div class="text-center mt-4">
+                <p class="text-muted small">Rates shown are for well-qualified applicants and are subject to change
+                  without notice.</p>
+              </div>
+            </div>
+            <div class="align-items-left">
+              <h3 class="text-center">Our Location</h3>
+              <p class="text-dark text-center">Five-star service at Klens! </p><br>
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.7585865981196!2d32.58223228885499!3d0.3135244999999985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbdf2116abdc3%3A0x8dc3068916728fc4!2sBhatia%20Chambers!5e0!3m2!1sen!2sug!4v1797503142320!5m2!1sen!2sug"
+                width="650" height="750" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+            </div>
+        </div>
+        </section>
+      </div>
+
+    </div>
+
+
+
+
+  </div>
+
+
+  <footer class=" text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-3 mb-4">
+          <h5>Klens</h5>
+          <p>
+            <em>A partner you can count on</em>
+          </p>
+
+
+        </div>
+
+        <div class="col-md-3 mb-4 ">
+          <h5>Quick links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2">
+              <a class=" text-white text-decoration-none" href="./index.html">Home</a>
+
+            </li>
+            <li class="mb-2">
+              <a class=" text-white text-decoration-none" href="./aboutus.html">About us</a>
+
+            </li>
+
+            <li class="mb-2">
+              <a class=" text-white text-decoration-none" href="./services.html">Our services</a>
+
+            </li>
+            <li class="mb-2">
+              <a class=" text-white text-decoration-none" href="./feedback.html">Contact us</a>
+
+            </li>
+
+          </ul>
+
+
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5>Contact us</h5>
+          <p>
+            Phone:0772367669
+          </p>
+          <p>
+            Phone:0704024449
+          </p>
+          <p>
+            Email:kalibbalajf@gmail.com
+          </p>
+          <p>Mon-Fri:8AM-5PM</p>
+          <P>Sat:9PM-1PM</P>
+
+
+
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5>Location</h5>
+          <p>
+            Plot5,Bhatia Chambers,Parliamentary Avenue
+          </p>
+          <p>
+            Kampala,Uganda
+          </p>
+
+        </div>
+        <div class="text-center">
+          <hr class="border light">
+        </div>
+      </div>
+      <p class="mb-0">
+        &copy; 2026 Klens Co Ltd
+      </p>
+
+    </div>
+
+
+
+  </footer>
+
+
+</body>
+</h
